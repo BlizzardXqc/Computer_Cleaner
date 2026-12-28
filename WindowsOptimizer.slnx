@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WindowsOptimizer.Core/WindowsOptimizer.Core.csproj" />
+  <Project Path="WindowsOptimizer.Tests/WindowsOptimizer.Tests.csproj" />
+  <Project Path="WindowsOptimizer/WindowsOptimizer.csproj" />
+</Solution>
